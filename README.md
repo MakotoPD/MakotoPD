@@ -10,12 +10,13 @@
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**Denalify**](https://app.denalify.com) | Kanban-style project management app currently in development | Vue.js, Nuxt, AdonisJS |
+| [**Spectra Launcher**](https://github.com/SpectraLauncher/Launcher) | Custom Minecraft Launcher build for better experience in creating modpacks. | Tauri, Rust, Node.js |
 | [**makoto.com.pl**](https://makoto.com.pl/) | Personal portfolio and web presence | Nuxt, SASS |
 | [**VoidLink**](https://github.com/MakotoPD/VoidLink) | Desktop app for hosting local Minecraft servers with a built-in tunnel — lets friends connect without port forwarding | Tauri, Rust, Node.js |
 | [**Create: Marketplace**](https://github.com/MakotoPD/CreateMarketplace) | Global market board for Create: Numismatics. Register your shops, browse server-wide offers, and navigate to them using Xaero's Minimap. | Java |
+| [**RustyFences**](https://github.com/SpectraLauncher/Launcher) | Desktop organizer for Windows and RustyFiles | Rust, GPUI, rf-gpui |
 | [**TextPlaceholderAPI-NeoForge**](https://github.com/MakotoPD/TextPlaceholderAPI-NeoForge) | Simple API for creating text placeholders in Minecraft using NeoForge. | Java |
 | [**MKT-Essentials**](https://github.com/MakotoPD/MKT-Essentials) | Server-side utility mod providing homes, warps, teleport requests, and admin tools. | Java |
-| [**Spectra Launcher**](https://github.com/SpectraLauncher/Launcher) | Custom Minecraft Launcher build for better experience in creating modpacks. | Tauri, Rust, Node.js |
 | [**Toccata**](https://github.com/MakotoPD/Toccata) | A open-source software and always free CD-ripping programme. | Tauri, Rust, Node.js |
 | [**ChromaFree**](https://github.com/MakotoPD/ChromaFree) | A lightweight virtual camera for Windows 11 that removes, replaces or blurs the background of your webcam on the GPU. It shows up as a regular camera called ChromaFree in Discord, browsers, Meld Studio, OBS and other apps.  | Rust, C++, Slint |
 | [**Streaming**](https://github.com/MakotoPD/streaming) | Chat, alerts, emote combos, scene screens, and more. Pick a style, tweak animations and paste one link into OBS. Tools for strreamers | Vue.js, Nuxt |
